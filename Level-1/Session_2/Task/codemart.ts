@@ -211,7 +211,7 @@ PublicProduct = {
     price: 50
     
 }
- 
+
 console.log(NewProduct);
 console.log(ProductPreview);
 console.log(ProductUpdate);
