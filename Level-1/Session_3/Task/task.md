@@ -1,6 +1,6 @@
 # 🥙 Am Farouk's Koshary Cart Goes Digital
 
-> **The story:** You are Am Farouk, owner of the most legendary koshary cart in Downtown Cairo. Business is booming — too booming. Orders are piling up, the rice guy calls back late, and you keep promising customers "دقيقتين بس" while it's clearly been ten. Your mission: write a JavaScript program to bring some async sanity to the chaos before someone starts a fight over extra da2a.
+> **The You story:** are Am Farouk, owner of the most legendary koshary cart in Downtown Cairo. Business is booming — too booming. Orders are piling up, the rice guy calls back late, and you keep promising customers "دقيقتين بس" while it's clearly been ten. Your mission: write a JavaScript program to bring some async sanity to the chaos before someone starts a fight over extra da2a.
 
 
 ---
